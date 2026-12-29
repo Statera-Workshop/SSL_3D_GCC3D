@@ -1,0 +1,17 @@
+{
+ "name": "xss4_gcc3d",
+ "group": "P4_SSL3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the random-weight reference",
+ "metric": "point mIoU (4 classes), linear probe",
+ "value": 0.2975,
+ "chance": 0.2745,
+ "first10_loss": 0.99692,
+ "last10_loss": 0.75872,
+ "gpu_h": 0.747,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 20:22",
+ "notes": "GCC-3D (Liang et al. 2021): voxel contrast with negatives weighted by their distance, then clustering of region features into pseudo classes. Workshop: region proposals from the ground-removed grid, swapped prediction over 64 prototypes; class IoU [0.938, 0.148, 0.081, 0.023], reference [0.941, 0.11, 0.042, 0.005]; 11999 steps, batch 8; peak VRAM 7.1 GiB; seed 777"
+}
